@@ -1,0 +1,1 @@
+# Data\n\nThe project downloads adjusted historical prices at runtime using `yfinance`. Generated market data and analysis outputs are saved locally when `python main.py` is run.\n
